@@ -255,7 +255,7 @@ audioData为语音文件内容，可以支持wav和MP3格式的音频内容
 ```java
 public GALILEO_RETURN_CODE EnableGreeting(boolean flag)
 ```
-在迎宾模式状态下，机器人前面走过客户时机器人会说欢迎光临之类的迎宾的话
+在迎宾模式状态下，机器人前面走过客户时机器人会说欢迎光临之类的迎宾的话。当flag为false时关闭迎宾模式。
 
 ### 检查机器人是否在线
 ```java
