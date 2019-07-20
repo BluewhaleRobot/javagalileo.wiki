@@ -48,6 +48,10 @@ String password 目标机器人的密码，默认密码为xiaoqiang
 OnConnectEventListener onConnect 连接回调函数，当此值不为null时，程序会在机器人连接成功时调用此回调函数。
 OnDisconnectEventListener onDisconnect 掉线回调函数，当此值不为null时，程序会在机器人掉线时调用此函数。
 
+### 保持连接
+public GALILEO_RETURN_CODE KeepConnection(boolean flag, int maxRetry)
+设置flag为true的时候，当SDK与机器人断开连接的时候将会自动重新连接。maxRetry为自动重连的最大尝试次数，默认为20次。每次重新连接失败是如果已设置连接回调，那么回调将会被调用，状态为连接超时。如果在最大尝试次数内无法连接机器人，则离线回调会被调用。状态为连接超时。
+
 ### 获取局域网内机器人
 ```java
 public ServerInfo[] GetServersOnline()
